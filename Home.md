@@ -8,6 +8,10 @@ The XSD/e library depends on the following third-party libraries:
 * [Xerces-c](https://xerces.apache.org/xerces-c)
 * [Boost](http://www.boost.org)
 
+The GUI building blocks are implemented with [Qt](https://www.qt.io/).
+
+The Brain Reliefer application is intended to run on all platforms.
+
 ## Compilation
 
 
