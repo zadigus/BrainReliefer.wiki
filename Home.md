@@ -12,6 +12,6 @@ The XSD/e library depends on the following third-party libraries:
 
 
 * [Linux compilation](https://github.com/zadigus/BrainReliefer/wiki/Linux-compilation)
-* [Android compilation]()
+* [Android compilation](Android-compilation)
 
 
