@@ -17,6 +17,6 @@ The Brain Reliefer application is intended to run on all platforms. Currently, h
 
 ## Compilation
 
-Basically, all the necessary build steps are implemented in these [scripts](https://github.com/zadigus/BrainReliefer/blob/master/config/cross-compilation/).
+Basically, all the necessary build steps are implemented in these [scripts](https://github.com/zadigus/BrainReliefer/blob/master/config/cross-compilation/). Cross-compilation of all the third-party libraries is a bit technical.
 
 
