@@ -4,7 +4,7 @@ The Brain Reliefer application basically manages lists of things to do and assig
  
 The XSD/e library depends on the following third-party libraries:
 
-* [ICU](site.icu-project.org)
+* [ICU](http://site.icu-project.org)
 * [Xerces-c](https://xerces.apache.org/xerces-c)
 * [Boost](http://www.boost.org)
 
