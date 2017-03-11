@@ -10,12 +10,14 @@ The XSD/e library depends on the following third-party libraries:
 
 The GUI building blocks are implemented with [Qt](https://www.qt.io/).
 
-The Brain Reliefer application is intended to run on all platforms.
+The Brain Reliefer application is intended to run on all platforms. Currently, however, only the following platforms have been tested:
+
+* Ubuntu 16.04 LTS
+* Android 6.0
 
 ## Compilation
 
-
-* [Linux compilation](https://github.com/zadigus/BrainReliefer/wiki/Linux-compilation)
+* [Linux compilation](Linux-compilation)
 * [Android compilation](Android-compilation)
 
 
