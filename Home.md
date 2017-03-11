@@ -17,7 +17,6 @@ The Brain Reliefer application is intended to run on all platforms. Currently, h
 
 ## Compilation
 
-* [Linux compilation](Linux-compilation)
-* [Android compilation](Android-compilation)
+Basically, all the necessary build steps are implemented in these [scripts](https://github.com/zadigus/BrainReliefer/blob/master/config/cross-compilation/).
 
 
