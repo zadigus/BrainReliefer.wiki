@@ -1,1 +1,6 @@
-Welcome to the BrainReliefer wiki!
+# Brain Reliefer
+## Topics
+* Linux compilation
+* Android compilation
+
+
