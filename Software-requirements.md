@@ -54,4 +54,5 @@
     6.3 Fill the user's table with the pushed data
 
 ### Agenda
-1. The application's own agenda can be synchronized with broadly used agendas (e.g. Google Calendar, iCalendar)
+1. The agenda is automatically synchronized with the database server as it is filled with the items' data
+2. The application's own agenda can be synchronized with broadly used agendas (e.g. Google Calendar, iCalendar)
