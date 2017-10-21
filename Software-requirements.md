@@ -12,11 +12,10 @@
 
 2. Item edition is not allowed; in order to modify an item, the user needs to delete it and create a new item with the desired data.
 
-## Agenda
-1. The application manages its own agenda
-2. The application's own agenda can be synchronized with broadly used agendas (e.g. Google Calendar, iCalendar)
+3. The application manages its own agenda
 
 ## Remote data backup
+### MySQL Database
 1. The application can be used without connecting with the database server at all; the data can be stored on the local device
 2. The user can push his data to the server as soon as he has an account
 
@@ -41,3 +40,6 @@
     6.2 Clear the user's table
 
     6.3 Fill the user's table with the pushed data
+
+### Agenda
+1. The application's own agenda can be synchronized with broadly used agendas (e.g. Google Calendar, iCalendar)
