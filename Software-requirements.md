@@ -12,7 +12,19 @@
 
 2. Item edition is not allowed; in order to modify an item, the user needs to delete it and create a new item with the desired data.
 
-3. The application manages its own agenda
+3. The following lists are provided by the application:
+
+    3.1 New Intrants
+
+    3.2 References
+
+    3.3 Incubated Intrants
+
+    3.4 Projects
+
+    3.5 Next Actions
+
+4. The application manages its own agenda
 
 ## Remote data backup
 ### MySQL Database
